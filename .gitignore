@@ -8,3 +8,5 @@ wheels/
 .python-version
 .github
 .venv
+.DS_Store
+*.csv
