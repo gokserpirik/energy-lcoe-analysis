@@ -4,9 +4,9 @@
 
 **Method:** Python-based discounted cash flow (DCF) model using real-market CAPEX data (2026 estimates), PVGIS-SARAH3 solar yield (fetched live via the PVGIS v5.3 API at runtime), and NASA POWER wind speed (fetched live via the NASA POWER climatology API, extrapolated to 100m hub height) — both queried at the **same GPS coordinates** (METU K1 Building, Çankaya, Ankara).
 
-**Key Finding:** At a 10% discount rate with mid-range CAPEX (1,250 USD/kW), Solar PV (**~1.04 TRY/kWh**) is significantly cheaper than Wind (**~3.19 TRY/kWh**) at the same METU site. Wind beats the 3.67 TRY/kWh grid price in 3 out of 9 combinations tested: at the lowest CAPEX (1,000 USD/kW) with both 10% and 15% discount rates, and at mid-CAPEX (1,250 USD/kW) with 10% only. Solar beats the grid price across all 9 CAPEX × discount rate combinations tested.
+**Key Finding:** At a 10% discount rate with mid-range CAPEX (1,250 USD/kW for wind; 13,000 TRY/kWp for solar), Solar PV (**~1.13 TRY/kWh**) is significantly cheaper than Wind (**~3.48 TRY/kWh**) at the same METU site. Wind beats the 3.67 TRY/kWh grid price in 3 out of 9 combinations tested: at the lowest CAPEX (1,000 USD/kW) with both 10% and 15% discount rates, and at mid-CAPEX (1,250 USD/kW) with 10% only. Solar beats the grid price across all 9 CAPEX × discount rate combinations tested.
 
-**Conclusion:** Solar is the robust choice at this site under any realistic financing scenario. Wind is competitive at low CAPEX and low-to-mid discount rates, but becomes more expensive than the grid at mid-to-high financing costs. Solar+Battery (~3.30 TRY/kWh at 10%) delivers dispatchable power cheaper than wind in all but the most favourable wind scenario.
+**Conclusion:** Solar is the robust choice at this site under any realistic financing scenario. Wind is competitive at low CAPEX and low-to-mid discount rates, but becomes more expensive than the grid at mid-to-high financing costs. Solar+Battery (~3.57 TRY/kWh at 10%) delivers dispatchable power cheaper than wind in all but the most favourable wind scenario.
 
 ![LCOE Sensitivity Chart](lcoe_sensitivity.png)
 
