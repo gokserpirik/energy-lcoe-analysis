@@ -1,5 +1,7 @@
 # Feasibility Analysis: Wind vs. Solar in METU (2026)
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Objective:** Determine the LCOE viability of onshore wind compared to solar PV at a single real site in Ankara - METU Civil Engineering K1 building.
 
 **Method:** Python-based discounted cash flow (DCF) model using real-market CAPEX data (2026 estimates), PVGIS-SARAH3 solar yield (fetched live via the PVGIS v5.3 API at runtime), and NASA POWER wind speed (fetched live via the NASA POWER climatology API, extrapolated to 100m hub height) — both queried at the **same GPS coordinates** (METU K1 Building, Çankaya, Ankara).
@@ -168,3 +170,7 @@ The script prints a sensitivity table to the terminal — LCOE (TRY/kWh) for Sol
 I used AI throughout this project. Early on I kept it at arm's length — using it mostly as a reference to check my reasoning, look things up, and tidy the README — so the learning stayed real.
 
 As the project progressed I leaned on it more heavily to move faster: it helped write inline comments, shaped some of the code structure, and got more actively involved in decisions like how to model the battery replacement or structure the sensitivity analysis.
+
+## License
+
+Released under the [MIT License](LICENSE). © 2026 Gokser Pirik.
